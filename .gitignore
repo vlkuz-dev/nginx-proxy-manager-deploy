@@ -1,0 +1,21 @@
+### Docker ###
+docker-compose.override.yml
+
+### Secrets ###
+.env
+*.env.local
+
+### Data volumes ###
+data/
+letsencrypt/
+
+### OS ###
+.DS_Store
+Thumbs.db
+
+### Editors ###
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
